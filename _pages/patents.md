@@ -2,7 +2,6 @@
 layout: page
 title: 专利·软著·著作
 permalink: /patents/
-description: 学术著作、发明专利授权与计算机软件著作权登记。
 nav: true
 nav_order: 3
 display_categories: [学术著作, 专利授权, 软件著作权]

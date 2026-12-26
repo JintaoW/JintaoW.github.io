@@ -2,7 +2,6 @@
 layout: page
 title: 主持项目
 permalink: /projects/
-description: 主持与参与的科研项目及教学改革项目。
 nav: true
 nav_order: 4
 display_categories: [科研项目, 教学项目]
