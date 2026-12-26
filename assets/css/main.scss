@@ -224,3 +224,17 @@ html[data-theme="dark"] {
   margin-top: 1.5rem;
   text-align: right;
 }
+
+/* 栏目分类标题：与正文同色并左对齐（原主题样式为浅色、右对齐） */
+.publications h2.bibliography,
+.projects h2.category {
+  color: var(--global-text-color);
+  text-align: left;
+}
+
+/* 论文页左侧期刊标注：刊名「当代教育实践与教学研究」较长，略缩字号并收紧左右内边距，避免溢出 */
+.publications .abbr .badge {
+  font-size: 10.5px;
+  padding-right: 2px;
+  padding-left: 2px;
+}
