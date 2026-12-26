@@ -19,6 +19,9 @@ nav_order: 7
 ## 教学与学生竞赛指导
 
 <div class="award-wall">
+  <div class="award-badge">山东省大学生数学与数学建模竞赛 · 二等奖<span>本科组非数学A类赛道 · 参赛学生：蔡守运 · 指导教师：<strong>王金涛</strong>、赵红霞 · 2026.12</span></div>
+  <div class="award-badge">山东省大学生力学理论与应用大赛 · 二等奖<span>本科生赛道 · 参赛学生：蔡守运 · 指导教师：姜睿、<strong>王金涛</strong> · 2026.11</span></div>
+  <div class="award-badge">山东省大学生力学理论与应用大赛 · 二等奖<span>本科生赛道 · 参赛学生：武智凯 · 指导教师：<strong>王金涛</strong>、姜睿 · 2026.11</span></div>
   <div class="award-badge">第十届全国高校 BIM 毕业设计创新大赛 · 优秀指导教师<span>2024.06</span></div>
   <div class="award-badge">第九届全国高校 BIM 毕业设计创新大赛 · 优秀指导教师<span>2023.06</span></div>
   <div class="award-badge">全国高校商业精英挑战赛创新创业竞赛山东省总决赛 · 优秀指导教师<span>2021.06</span></div>
