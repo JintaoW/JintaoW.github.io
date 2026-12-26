@@ -12,7 +12,7 @@ nav_order: 7
 <div class="award-wall">
   <div class="award-badge">教育部科学技术进步二等奖<span>深部采矿围岩破坏力学及全空间协同控制技术 · 排名 4/14 · 2016-229 · 2017.02</span></div>
   <div class="award-badge">中国岩石力学与工程学会科技进步二等奖<span>大采出空间覆岩渐进破坏机理及围岩控制技术 · 排名 3/10 · 2016YK(J)-2-04-R03 · 2016.12</span></div>
-  <div class="award-badge">领跑者 5000 · 中国精品科技期刊顶尖学术论文<span>《深部巷道围岩宏细观破坏行为及控制技术》· 2023.09</span></div>
+  <div class="award-badge">领跑者 5000 · 中国精品科技期刊顶尖学术论文<span>《深部巷道围岩宏细观破坏行为及控制技术》· 国际煤炭科学技术学报（英文）· 2019，6(3)：301–319 · 左建平、<strong>王金涛</strong>、江芸倩 · 2023.09</span></div>
   <div class="award-badge">2024 年度知网高影响力学者<span>中国知网 · 2024</span></div>
 </div>
 
@@ -28,7 +28,8 @@ nav_order: 7
   <div class="award-badge">第十九届“挑战杯”鲁东大学大学生课外学术科技作品竞赛 · 三等奖<span>指导教师：<strong>王金涛</strong> · 2025.04</span></div>
   <div class="award-badge">鲁东大学水利土木学院第一届大学生科技创新大赛（研究生组）· 二等奖<span>指导教师：<strong>王金涛</strong> · 2024.10</span></div>
   <div class="award-badge">第九届高等院校项目管理大赛校级选拔赛 · 一等奖<span>指导教师：<strong>王金涛</strong> · 2024.05</span></div>
-  <div class="award-badge">全国高校商业精英挑战赛创新创业竞赛山东省总决赛 · 三等奖（2 项）<span>指导教师：<strong>王金涛</strong> · 2021.06</span></div>
+  <div class="award-badge">全国高校商业精英挑战赛创新创业竞赛山东省总决赛 · 三等奖<span>参赛学生：丁安坤、高吉星、王锦洋、吴伟、张丽 · 指导教师：<strong>王金涛</strong> · 2021.06</span></div>
+  <div class="award-badge">全国高校商业精英挑战赛创新创业竞赛山东省总决赛 · 三等奖<span>参赛学生：王如鹏、王晓莹、张恒瑜、丁升翼、李浩 · 指导教师：<strong>王金涛</strong> · 2021.06</span></div>
 </div>
 
 ## 荣誉称号

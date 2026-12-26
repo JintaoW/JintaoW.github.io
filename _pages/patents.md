@@ -1,14 +1,14 @@
 ---
 layout: page
-title: 专利与软著
+title: 专利·软著·著作
 permalink: /patents/
-description: 发明专利授权与计算机软件著作权登记。
+description: 学术著作、发明专利授权与计算机软件著作权登记。
 nav: true
 nav_order: 3
-display_categories: [专利授权, 软件著作权]
+display_categories: [学术著作, 专利授权, 软件著作权]
 ---
 
-<!-- pages/patents.md ：专利与软著，按类别以纯列表形式列出，不做卡片。条目内容在 _projects/ 目录下（category 为“专利授权”或“软件著作权”）。 -->
+<!-- pages/patents.md ：专利·软著·著作，按类别以纯列表形式列出，不做卡片。条目内容在 _projects/ 目录下（category 为“学术著作”“专利授权”或“软件著作权”）。 -->
 <div class="projects">
   {% for category in page.display_categories %}
     <a id="{{ category }}" href=".#{{ category }}">
