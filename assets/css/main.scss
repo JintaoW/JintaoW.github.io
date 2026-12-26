@@ -215,3 +215,12 @@ html[data-theme="dark"] {
   font-size: 0.95rem;
   line-height: 1.6;
 }
+
+/* 论文页：类别（h2）下的年份（h3）沿用原年份标题的样式 */
+.publications h3.bibliography {
+  color: var(--global-divider-color);
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1rem;
+  margin-top: 1.5rem;
+  text-align: right;
+}
