@@ -1,13 +1,13 @@
 ---
 layout: page
-title: 主持项目
+title: 项目
 permalink: /projects/
 nav: true
 nav_order: 4
-display_categories: [科研项目, 教学项目]
+display_categories: [教学项目, 科研项目]
 ---
 
-<!-- pages/projects.md ：主持项目，按类别以纯列表形式列出，不做卡片。专利与软著见 _pages/patents.md。 -->
+<!-- pages/projects.md ：项目，按类别以纯列表形式列出，不做卡片。专利与软著见 _pages/patents.md。 -->
 <div class="projects">
   {% for category in page.display_categories %}
     <a id="{{ category }}" href=".#{{ category }}">

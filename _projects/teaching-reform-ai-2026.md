@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 校级人工智能赋能课程建设项目
+title: 鲁东大学人工智能赋能课程建设项目
 description: 混凝土结构设计原理 · 主持 · 2026.09–2027.09 · 在研
 img: assets/img/cover-teaching.png
 importance: 1
