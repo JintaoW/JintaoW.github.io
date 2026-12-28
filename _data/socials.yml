@@ -2,7 +2,6 @@
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 email: wangjintao@ldu.edu.cn # your email address
-github_username: JintaoW # your GitHub username
 scholar_userid: shzfycMAAAAJ # your Google Scholar ID
 orcid_id: 0000-0001-7557-2490 # your ORCID iD
 research_gate_profile: Jintao-Wang-3 # your ResearchGate profile (the part after /profile/ in the URL)
