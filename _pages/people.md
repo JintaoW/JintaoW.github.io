@@ -26,14 +26,13 @@ nav_order: 5
       </span>
       <span class="student-info">
         <span class="student-name">刘家华</span>
-        <span class="student-meta">2025 级硕士研究生 · 岩石矿物空间分布特征</span>
       </span>
     </summary>
     <div class="student-detail">
       <ul>
-        <li>参与软件著作权《基于图像分割的裂隙网络量化分析平台 V1.0》（2026SR1332792，2026.12）</li>
-        <li>参与软件著作权《多尺度裂隙演变智能监测平台 V1.0》（2026SR0772572，2026.07）</li>
-        <li>参与软件著作权《多相固体组分空间分布特征检验系统 V1.0》（2025SR2461110）</li>
+        <li>软件著作权《基于图像分割的裂隙网络量化分析平台 V1.0》（著作权人：鲁东大学、<strong>刘家华</strong>、<strong>王金涛</strong>；登记号：2026SR1332792；登记日期：2026.12.14）</li>
+        <li>软件著作权《多尺度裂隙演变智能监测平台 V1.0》（著作权人：鲁东大学、<strong>刘家华</strong>、<strong>王金涛</strong>；登记号：2026SR0772572；登记日期：2026.07.24）</li>
+        <li>软件著作权《多相固体组分空间分布特征检验系统 V1.0》（完成人：王志先、<strong>王金涛</strong>、王传昊、孙连梅、<strong>刘家华</strong>；登记号：2025SR2461110；登记日期：2025.12.23）</li>
       </ul>
     </div>
   </details>
@@ -52,12 +51,11 @@ nav_order: 5
       </span>
       <span class="student-info">
         <span class="student-name">王志先</span>
-        <span class="student-meta">2024 级硕士研究生 · 多相固体组分空间分布</span>
       </span>
     </summary>
     <div class="student-detail">
       <ul>
-        <li>软件著作权《多相固体组分空间分布特征检验系统 V1.0》第一完成人（2025SR2461110，2025.12）</li>
+        <li>软件著作权《多相固体组分空间分布特征检验系统 V1.0》（完成人：<strong>王志先</strong>、<strong>王金涛</strong>、王传昊、孙连梅、刘家华；登记号：2025SR2461110；登记日期：2025.12.23）</li>
       </ul>
     </div>
   </details>
@@ -71,11 +69,11 @@ nav_order: 5
       </span>
       <span class="student-info">
         <span class="student-name">孙连梅</span>
-        <span class="student-meta">2024 级硕士研究生 · 岩石力学与工程</span>
       </span>
     </summary>
     <div class="student-detail">
       <ul>
+        <li>软件著作权《多相固体组分空间分布特征检验系统 V1.0》（完成人：王志先、<strong>王金涛</strong>、王传昊、<strong>孙连梅</strong>、刘家华；登记号：2025SR2461110；登记日期：2025.12.23）</li>
         <li>2025 年校级研究生学业奖学金二等奖、2024 年三等奖</li>
         <li>2024–2025 学年校级“优秀研究生”</li>
         <li>第十九届“挑战杯”鲁东大学大学生课外学术科技作品竞赛校级三等奖</li>
@@ -99,13 +97,13 @@ nav_order: 5
       </span>
       <span class="student-info">
         <span class="student-name">王传昊</span>
-        <span class="student-meta">2023 级硕士研究生 · 岩石矿物空间相关性建模</span>
       </span>
     </summary>
     <div class="student-detail">
       <ul>
-        <li>软件著作权《岩石矿物空间相关性分析与建模系统 V1.0》第一完成人（2024SR1373373）</li>
-        <li>发明专利《考虑矿物空间分布特征与非均质性的岩石数值建模方法》第二发明人（ZL202410568647.8）</li>
+        <li>软件著作权《岩石矿物空间相关性分析与建模系统 V1.0》（完成人：<strong>王传昊</strong>、<strong>王金涛</strong>、刘洋、秦大龙；登记号：2024SR1373373；登记日期：2024.09.13）</li>
+        <li>软件著作权《多相固体组分空间分布特征检验系统 V1.0》（完成人：王志先、<strong>王金涛</strong>、<strong>王传昊</strong>、孙连梅、刘家华；登记号：2025SR2461110；登记日期：2025.12.23）</li>
+        <li>发明专利《考虑矿物空间分布特征与非均质性的岩石数值建模方法》（专利号：ZL202410568647.8；发明人：<strong>王金涛</strong>、<strong>王传昊</strong>、姜广辉、刘兴宗、刘岩；授权日：2024.10.29）</li>
         <li>中国岩石力学与工程学会会员；校级优秀毕业生、校级优秀毕业论文</li>
         <li>学院研究生会主席团成员、院级优秀研究生干部；主持本校“研究生创新项目”（首届）1 项</li>
         <li>2025 年校级研究生学业奖学金三等奖、2024 年一等奖</li>
