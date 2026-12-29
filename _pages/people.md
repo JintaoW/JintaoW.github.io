@@ -105,7 +105,7 @@ nav_order: 5
     <div class="student-detail">
       <!-- 科研与创新 -->
       <ul>
-        <li>论文《A scalar elastic damage model for heterogeneous rocks》（作者：Jintao Wang、<strong>Chuanhao Wang</strong>、Gang Li、Youngjun Zhang、Jinhao Wen、Mingbin Wang、Xingzong Liu、Sijia Liu；Journal of Mountain Science，2026，23(8)：4042–4064；DOI：10.1007/s11629-025-0177-0）</li>
+        <li>论文《A scalar elastic damage model for heterogeneous rocks》（作者：Jintao Wang、<strong>Chuanhao Wang</strong>、Gang Li、Youngjun Zhang、Jinhao Wen、Mingbin Wang、Xingzong Liu、Sijia Liu；Journal of Mountain Science，2026，23(8)：4042–4064）</li>
         <li>发明专利《考虑矿物空间分布特征与非均质性的岩石数值建模方法》（专利号：ZL202410568647.8；发明人：王金涛、<strong>王传昊</strong>、姜广辉、刘兴宗、刘岩；授权日：2024.10.29）</li>
         <li>软件著作权《多相固体组分空间分布特征检验系统 V1.0》（完成人：王志先、王金涛、<strong>王传昊</strong>、孙连梅、刘家华；登记号：2025SR2461110；登记日期：2025.12.23）</li>
         <li>软件著作权《岩石矿物空间相关性分析与建模系统 V1.0》（完成人：<strong>王传昊</strong>、王金涛、刘洋、秦大龙；登记号：2024SR1373373；登记日期：2024.09.13）</li>
